@@ -1,0 +1,6 @@
+{
+  "name": "Kule",
+  "description": "Tek dokunuşla blok dizme oyunu. Çevrimdışı PWA kurulumu ve indirilebilir Android APK derleme paketi ile gelir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
